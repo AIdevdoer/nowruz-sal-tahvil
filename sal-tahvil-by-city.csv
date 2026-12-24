@@ -1,0 +1,61 @@
+gregorian_year,solar_hijri_year,city,timezone,local_time,utc_offset
+2027,1406,Tehran,Asia/Tehran,"Sat Mar 20 2027, 23:54:43",+03:30
+2027,1406,Kabul,Asia/Kabul,"Sun Mar 21 2027, 00:54:43",+04:30
+2027,1406,Dushanbe,Asia/Dushanbe,"Sun Mar 21 2027, 01:24:43",+05:00
+2027,1406,Baku,Asia/Baku,"Sun Mar 21 2027, 00:24:43",+04:00
+2027,1406,Istanbul,Europe/Istanbul,"Sat Mar 20 2027, 23:24:43",+03:00
+2027,1406,Dubai,Asia/Dubai,"Sun Mar 21 2027, 00:24:43",+04:00
+2027,1406,London,Europe/London,"Sat Mar 20 2027, 20:24:43",+00:00
+2027,1406,Paris / Berlin / Stockholm,Europe/Paris,"Sat Mar 20 2027, 21:24:43",+01:00
+2027,1406,Toronto / New York,America/Toronto,"Sat Mar 20 2027, 16:24:43",-04:00
+2027,1406,Chicago / Austin,America/Chicago,"Sat Mar 20 2027, 15:24:43",-05:00
+2027,1406,Denver,America/Denver,"Sat Mar 20 2027, 14:24:43",-06:00
+2027,1406,Los Angeles / Vancouver,America/Los_Angeles,"Sat Mar 20 2027, 13:24:43",-07:00
+2027,1406,Sydney,Australia/Sydney,"Sun Mar 21 2027, 07:24:43",+11:00
+2027,1406,Tokyo,Asia/Tokyo,"Sun Mar 21 2027, 05:24:43",+09:00
+2027,1406,Kuala Lumpur,Asia/Kuala_Lumpur,"Sun Mar 21 2027, 04:24:43",+08:00
+2028,1407,Tehran,Asia/Tehran,"Mon Mar 20 2028, 05:47:00",+03:30
+2028,1407,Kabul,Asia/Kabul,"Mon Mar 20 2028, 06:47:00",+04:30
+2028,1407,Dushanbe,Asia/Dushanbe,"Mon Mar 20 2028, 07:17:00",+05:00
+2028,1407,Baku,Asia/Baku,"Mon Mar 20 2028, 06:17:00",+04:00
+2028,1407,Istanbul,Europe/Istanbul,"Mon Mar 20 2028, 05:17:00",+03:00
+2028,1407,Dubai,Asia/Dubai,"Mon Mar 20 2028, 06:17:00",+04:00
+2028,1407,London,Europe/London,"Mon Mar 20 2028, 02:17:00",+00:00
+2028,1407,Paris / Berlin / Stockholm,Europe/Paris,"Mon Mar 20 2028, 03:17:00",+01:00
+2028,1407,Toronto / New York,America/Toronto,"Sun Mar 19 2028, 22:17:00",-04:00
+2028,1407,Chicago / Austin,America/Chicago,"Sun Mar 19 2028, 21:17:00",-05:00
+2028,1407,Denver,America/Denver,"Sun Mar 19 2028, 20:17:00",-06:00
+2028,1407,Los Angeles / Vancouver,America/Los_Angeles,"Sun Mar 19 2028, 19:17:00",-07:00
+2028,1407,Sydney,Australia/Sydney,"Mon Mar 20 2028, 13:17:00",+11:00
+2028,1407,Tokyo,Asia/Tokyo,"Mon Mar 20 2028, 11:17:00",+09:00
+2028,1407,Kuala Lumpur,Asia/Kuala_Lumpur,"Mon Mar 20 2028, 10:17:00",+08:00
+2029,1408,Tehran,Asia/Tehran,"Tue Mar 20 2029, 11:31:52",+03:30
+2029,1408,Kabul,Asia/Kabul,"Tue Mar 20 2029, 12:31:52",+04:30
+2029,1408,Dushanbe,Asia/Dushanbe,"Tue Mar 20 2029, 13:01:52",+05:00
+2029,1408,Baku,Asia/Baku,"Tue Mar 20 2029, 12:01:52",+04:00
+2029,1408,Istanbul,Europe/Istanbul,"Tue Mar 20 2029, 11:01:52",+03:00
+2029,1408,Dubai,Asia/Dubai,"Tue Mar 20 2029, 12:01:52",+04:00
+2029,1408,London,Europe/London,"Tue Mar 20 2029, 08:01:52",+00:00
+2029,1408,Paris / Berlin / Stockholm,Europe/Paris,"Tue Mar 20 2029, 09:01:52",+01:00
+2029,1408,Toronto / New York,America/Toronto,"Tue Mar 20 2029, 04:01:52",-04:00
+2029,1408,Chicago / Austin,America/Chicago,"Tue Mar 20 2029, 03:01:52",-05:00
+2029,1408,Denver,America/Denver,"Tue Mar 20 2029, 02:01:52",-06:00
+2029,1408,Los Angeles / Vancouver,America/Los_Angeles,"Tue Mar 20 2029, 01:01:52",-07:00
+2029,1408,Sydney,Australia/Sydney,"Tue Mar 20 2029, 19:01:52",+11:00
+2029,1408,Tokyo,Asia/Tokyo,"Tue Mar 20 2029, 17:01:52",+09:00
+2029,1408,Kuala Lumpur,Asia/Kuala_Lumpur,"Tue Mar 20 2029, 16:01:52",+08:00
+2030,1409,Tehran,Asia/Tehran,"Wed Mar 20 2030, 17:21:58",+03:30
+2030,1409,Kabul,Asia/Kabul,"Wed Mar 20 2030, 18:21:58",+04:30
+2030,1409,Dushanbe,Asia/Dushanbe,"Wed Mar 20 2030, 18:51:58",+05:00
+2030,1409,Baku,Asia/Baku,"Wed Mar 20 2030, 17:51:58",+04:00
+2030,1409,Istanbul,Europe/Istanbul,"Wed Mar 20 2030, 16:51:58",+03:00
+2030,1409,Dubai,Asia/Dubai,"Wed Mar 20 2030, 17:51:58",+04:00
+2030,1409,London,Europe/London,"Wed Mar 20 2030, 13:51:58",+00:00
+2030,1409,Paris / Berlin / Stockholm,Europe/Paris,"Wed Mar 20 2030, 14:51:58",+01:00
+2030,1409,Toronto / New York,America/Toronto,"Wed Mar 20 2030, 09:51:58",-04:00
+2030,1409,Chicago / Austin,America/Chicago,"Wed Mar 20 2030, 08:51:58",-05:00
+2030,1409,Denver,America/Denver,"Wed Mar 20 2030, 07:51:58",-06:00
+2030,1409,Los Angeles / Vancouver,America/Los_Angeles,"Wed Mar 20 2030, 06:51:58",-07:00
+2030,1409,Sydney,Australia/Sydney,"Thu Mar 21 2030, 00:51:58",+11:00
+2030,1409,Tokyo,Asia/Tokyo,"Wed Mar 20 2030, 22:51:58",+09:00
+2030,1409,Kuala Lumpur,Asia/Kuala_Lumpur,"Wed Mar 20 2030, 21:51:58",+08:00
